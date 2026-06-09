@@ -1,0 +1,11 @@
+function Home() {
+    return (
+      <div className="flex items-center justify-center min-h-[80vh]">
+        <h1 className="text-6xl md:text-8xl font-extrabold text-white text-center animate-pulse drop-shadow-[0_0_20px_white]">
+          MABEL CHUKWUMAH
+        </h1>
+      </div>
+    );
+  }
+  
+  export default Home;
